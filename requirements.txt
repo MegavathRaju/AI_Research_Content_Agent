@@ -1,0 +1,8 @@
+langchain
+langchain_community
+langchain_groq
+langchain_ollama
+duckduckgo-search
+streamlit
+ddgs
+python-dotenv
